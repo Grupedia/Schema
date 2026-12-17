@@ -1,0 +1,20 @@
+# Your first simulation
+
+[Downloads](../README.md) · [Français](guide-fr.md)
+
+1. On the home screen, open **Démarrage étoile-triangle**. This example starts a motor in star, then switches to delta.
+2. Click **Simuler**, then **S1 · Marche**. Watch the status change from **Étoile** to **Triangle** after three seconds.
+3. Click **S0 · Arrêt**. Start again and click **F1 · Déclencher** to simulate an overload trip. **F1 · Réarmer** clears the trip. Press **S1** again to restart.
+4. Choose **Fin de simulation** to edit. Double-click a timed contact to change its delay. Save a copy with **Ctrl+Shift+S** or **Cmd+Shift+S**.
+
+## Draw and troubleshoot
+
+- Select **Triphasé** and click the canvas to place L1, L2 and L3.
+- Press **W** and click two terminals to connect them. Click between terminals to add bends. Click a wire to create a junction. A crossing alone leaves the wires independent.
+- Press **Esc** to finish and **V** to select. A red ring indicates an unconnected terminal. Choose **Analyser** and click a finding to locate the terminal.
+- Give a coil and its associated contacts the same reference on the same sheet. Press **0** to fit the drawing.
+- Save with **Ctrl+S** or **Cmd+S** before closing. Use **Exporter en PDF** for an A4 copy of the active sheet.
+
+## Motor catalogs
+
+The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue**, select a compatible Grupedia motor JSON file and choose **Installer**. Try the fictional record in `examples/demo.json` included in the download. Installed catalogs stay on your device. A reference attached to a motor travels with the project.
