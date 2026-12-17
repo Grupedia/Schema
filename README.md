@@ -4,16 +4,16 @@ Draw and simulate motor power and control circuits on your desktop. The interfac
 
 [Quick start](docs/guide.md) · [Guide en français](docs/guide-fr.md) · [Report a bug](https://github.com/Grupedia/Schema/issues/new/choose)
 
-## Download Community 0.3.11
+## Download Community 0.3.12
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| macOS · Apple Silicon | [Disk image](https://github.com/Grupedia/Schema/releases/download/v0.3.11/Grupedia-Schema-Community-0.3.11-macOS-arm64.dmg) | Open the DMG and drag the app to Applications. |
-| Windows · x64 | [Installer ZIP](https://github.com/Grupedia/Schema/releases/download/v0.3.11/Grupedia-Schema-Community-0.3.11-Windows-x64.zip) | Extract the ZIP and run Setup.exe. Requires [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
+| macOS · Apple Silicon | [Disk image](https://github.com/Grupedia/Schema/releases/download/v0.3.12/Grupedia-Schema-Community-0.3.12-macOS-arm64.dmg) | Open the DMG and drag the app to Applications. |
+| Windows · x64 | [Installer ZIP](https://github.com/Grupedia/Schema/releases/download/v0.3.12/Grupedia-Schema-Community-0.3.12-Windows-x64.zip) | Extract the ZIP and run Setup.exe. Requires [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
 
 These preview builds lack verified publisher signatures. macOS may block the app because it is ad hoc signed and has no Apple notarization. The Windows executable is unsigned. Follow your device’s security policy.
 
-[SHA-256 checksums](https://github.com/Grupedia/Schema/releases/download/v0.3.11/SHA256SUMS.txt) · [All releases](https://github.com/Grupedia/Schema/releases)
+[SHA-256 checksums](https://github.com/Grupedia/Schema/releases/download/v0.3.12/SHA256SUMS.txt) · [All releases](https://github.com/Grupedia/Schema/releases)
 
 GitHub’s automatic source archives contain the public guides and issue forms only. For the app, choose the DMG or ZIP above.
 
@@ -21,7 +21,7 @@ GitHub’s automatic source archives contain the public guides and issue forms o
 
 ## Automatic updates
 
-Install 0.3.11 manually once. The app checks at startup and every 12 hours. Choose **Mettre à jour** to install a signed update or **Plus tard** to defer. Save any changes first. For a manual check, open **Aide**.
+If you have 0.3.11, open **Aide** to update. Older versions require a manual installation. Check the installed version in **Aide**. The app checks at startup and every 12 hours. Choose **Mettre à jour** to install a signed update or **Plus tard** to defer. Save any changes first. For a manual check, open **Aide**.
 
 Pro activation sends a signed license and a random device identifier to Grupedia’s Supabase service. The server records the license ID, edition, expiry, seat limit, hashed device ID and activation timestamps. Project files stay on your computer. Reconnect at least every 30 days. Use **Désactiver sur cet appareil** online to release a seat.
 
