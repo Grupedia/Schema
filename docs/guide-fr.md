@@ -23,9 +23,9 @@ La simulation est pédagogique. Elle ne valide pas la sécurité d’une install
 
 ## Passer à Pro
 
-1. Enregistre tes projets. Si tu utilises Community 0.3.9, installe Community 0.3.10 pour accéder au bouton **Passer à Pro**. Choisis **Voir les offres** pour comparer les éditions. La boutique en ligne est en préparation.
-2. Décompresse le ZIP privé reçu avec la licence. Clique sur **Passer à Pro → J’ai déjà une clé**, puis colle toute la clé du fichier **License.txt**. La vérification fonctionne hors ligne.
-3. Sur Mac Apple Silicon, ouvre le DMG et glisse Pro dans Applications. Sur Windows x64, décompresse aussi le ZIP interne avant de lancer le fichier EXE. Garde la DLL dans le même dossier.
+1. Enregistre tes projets. Si tu utilises Community 0.3.9, installe Community 0.3.11 pour accéder au bouton **Passer à Pro**. Choisis **Voir les offres** pour comparer les éditions. La boutique en ligne est en préparation.
+2. Décompresse le ZIP privé reçu avec la licence. Clique sur **Passer à Pro → J’ai déjà une clé**, puis colle toute la clé du fichier **License.txt**. Active ta licence en ligne et reconnecte-toi tous les 30 jours.
+3. Sur Mac Apple Silicon, ouvre le DMG et glisse Pro dans Applications. Sur Windows x64, décompresse aussi le ZIP interne avant de lancer le fichier EXE. Lance Setup.exe.
 4. Lance Pro avec le même compte système. Si nécessaire, saisis la même clé dans **Gérer la licence**. Tu peux aussi activer Pro directement sans installer Community.
 5. Rouvre tes projets. Lors du premier accès au catalogue, Pro copie la bibliothèque Community si celle de Pro n’existe pas encore. Les deux bibliothèques évoluent ensuite séparément.
 

@@ -21,9 +21,9 @@ The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue
 
 ## Upgrade to Pro
 
-1. Save your projects. If you have Community 0.3.9, install Community 0.3.10 to see **Passer à Pro**. Choose **Voir les offres** to compare plans. Online checkout is not available yet.
-2. Extract your private delivery ZIP. Open **Passer à Pro → J’ai déjà une clé** and paste the complete key from **License.txt**. Activation works offline.
-3. On Apple Silicon, open the included DMG and drag Pro to Applications. On Windows x64, extract the inner ZIP fully, then launch the EXE. Keep the DLL alongside it.
+1. Save your projects. If you have Community 0.3.9, install Community 0.3.11 to see **Passer à Pro**. Choose **Voir les offres** to compare plans. Online checkout is not available yet.
+2. Extract your private delivery ZIP. Open **Passer à Pro → J’ai déjà une clé** and paste the complete key from **License.txt**. Activation requires internet. Reconnect every 30 days.
+3. On Apple Silicon, open the included DMG and drag Pro to Applications. On Windows x64, extract the inner ZIP fully, then launch the EXE. Run Setup.exe.
 4. Open Pro under the same system account. If the system credential is unavailable, use **Gérer la licence** in Pro and enter the same key. You can also activate directly in Pro without installing Community.
 5. Open your saved projects. When you first open the motor catalog, Pro copies the Community library if no Pro library exists. Later changes stay separate.
 
