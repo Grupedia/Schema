@@ -18,3 +18,13 @@
 ## Motor catalogs
 
 The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue**, select a compatible Grupedia motor JSON file and choose **Installer**. Try the fictional record in `examples/demo.json` included in the download. Installed catalogs stay on your device. A reference attached to a motor travels with the project.
+
+## Upgrade to Pro
+
+1. Save your projects. If you have Community 0.3.9, install Community 0.3.10 to see **Passer à Pro**. Choose **Voir les offres** to compare plans. Online checkout is not available yet.
+2. Extract your private delivery ZIP. Open **Passer à Pro → J’ai déjà une clé** and paste the complete key from **License.txt**. Activation works offline.
+3. On Apple Silicon, open the included DMG and drag Pro to Applications. On Windows x64, extract the inner ZIP fully, then launch the EXE. Keep the DLL alongside it.
+4. Open Pro under the same system account. If the system credential is unavailable, use **Gérer la licence** in Pro and enter the same key. You can also activate directly in Pro without installing Community.
+5. Open your saved projects. When you first open the motor catalog, Pro copies the Community library if no Pro library exists. Later changes stay separate.
+
+Keep the ZIP and key private. If either is missing, contact the person who supplied your license.

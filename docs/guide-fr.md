@@ -20,3 +20,13 @@
 Le catalogue est vide au départ. Dans **Catalogue moteurs**, choisis **Importer un catalogue**, ouvre le fichier fictif `examples/demo.json` fourni avec l’application, puis clique sur **Installer**. Les catalogues restent sur ton appareil. Les données d’une référence associée à un moteur sont enregistrées dans le projet.
 
 La simulation est pédagogique. Elle ne valide pas la sécurité d’une installation réelle.
+
+## Passer à Pro
+
+1. Enregistre tes projets. Si tu utilises Community 0.3.9, installe Community 0.3.10 pour accéder au bouton **Passer à Pro**. Choisis **Voir les offres** pour comparer les éditions. La boutique en ligne est en préparation.
+2. Décompresse le ZIP privé reçu avec la licence. Clique sur **Passer à Pro → J’ai déjà une clé**, puis colle toute la clé du fichier **License.txt**. La vérification fonctionne hors ligne.
+3. Sur Mac Apple Silicon, ouvre le DMG et glisse Pro dans Applications. Sur Windows x64, décompresse aussi le ZIP interne avant de lancer le fichier EXE. Garde la DLL dans le même dossier.
+4. Lance Pro avec le même compte système. Si nécessaire, saisis la même clé dans **Gérer la licence**. Tu peux aussi activer Pro directement sans installer Community.
+5. Rouvre tes projets. Lors du premier accès au catalogue, Pro copie la bibliothèque Community si celle de Pro n’existe pas encore. Les deux bibliothèques évoluent ensuite séparément.
+
+Garde la clé et le ZIP confidentiels. En cas de fichier manquant, contacte la personne qui a fourni la licence.
