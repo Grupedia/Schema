@@ -30,3 +30,9 @@ La simulation est pédagogique. Elle ne valide pas la sécurité d’une install
 5. Rouvre tes projets. Lors du premier accès au catalogue, Pro copie la bibliothèque Community si celle de Pro n’existe pas encore. Les deux bibliothèques évoluent ensuite séparément.
 
 Garde la clé et le ZIP confidentiels. En cas de fichier manquant, contacte la personne qui a fourni la licence.
+
+## Sélecteur à deux positions
+
+Dans **Commande**, place un **Sélecteur NO** et un **Sélecteur NF**. Donne-leur le même repère, par exemple **SA1**, pour les commander ensemble. Dans **Simuler**, clique sur le sélecteur ou sur **SA1 · Position 0**. En position 1, le contact NO se ferme et le NF s’ouvre. La position reste maintenue jusqu’au prochain clic. La simulation suivante démarre en position 0.
+
+Ouvre `examples/Selecteur.schema` dans le téléchargement pour essayer avec deux voyants. Les fichiers qui utilisent ces symboles nécessitent la version 0.3.13 ou une version ultérieure.

@@ -28,3 +28,9 @@ The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue
 5. Open your saved projects. When you first open the motor catalog, Pro copies the Community library if no Pro library exists. Later changes stay separate.
 
 Keep the ZIP and key private. If either is missing, contact the person who supplied your license.
+
+## Two-position selector
+
+Under **Commande**, place a **Sélecteur NO** and **Sélecteur NF**. Give both contacts the same tag, such as **SA1**, to operate them together. In simulation click either selector or **SA1 · Position 0**. Position 1 closes the normally open contact and opens the normally closed one. It stays selected until clicked again. Each simulation starts in position 0.
+
+Open `examples/Selecteur.schema` from the download to try the two-lamp example. Drawings with selectors require version 0.3.13 or later.
