@@ -59,3 +59,13 @@ En **Avancé**, double-clique sur un appareil pour saisir ses valeurs. Pour un c
 **Essai** — Ouvre `examples/Avance.schema` dans les fichiers de l’installateur, lance la simulation et bascule SA1. Observe les mesures. Arrête la simulation, change la tension nominale de M1 à 230 V puis répète l’essai. Le modèle signale la surtension de M1 sur le réseau 400 V.
 
 Ce modèle pédagogique compare strictement les valeurs nominales. Il additionne les intensités sans déphasage et attribue la charge au chemin conducteur le plus court en cas de chemins parallèles. Il ne reproduit pas les transitoires de démarrage, les variations de couplage des enroulements, les courbes de déclenchement ou l’échauffement. Il ne permet pas de dimensionner ou de valider une installation.
+
+## Retrouver et régler les appareils
+
+Dans les deux modes, ouvre **Appareils** avec **Ctrl+F** ou **⌘F** sur Mac. Cherche un repère, un type d’appareil ou une référence moteur sur la feuille active. Clique sur un résultat pour le localiser. La touche Entrée affiche le premier résultat.
+
+En mode **Avancé**, hors simulation, clique sur **Tension manquante**. Filtre par exemple sur « bobine », vérifie la liste et saisis une tension commune. Seuls les appareils affichés sans tension nominale sont modifiés. **Ctrl+Z** ou **⌘Z** annule le groupe en une seule fois.
+
+- **Moteurs** — Double-clique sur un moteur pour régler le rendement en pourcentage et le facteur de puissance de 0,001 à 1. La puissance saisie correspond à la puissance utile. La puissance absorbée et le courant estimé apparaissent dans la fenêtre. Le bouton **Rétablir la fiche moteur** reprend les données de la référence associée.
+- **Mesures** — La carte du triphasé indique le courant de chaque phase. Les barres utilisent la limite réglée par phase ou, si elle est absente, le courant le plus élevé. Les mesures du transformateur distinguent puissance active (W) et apparente (VA). La limite du transformateur porte sur les VA. Clique sur une mesure pour retrouver l’appareil.
+- **Pannes** — Clique sur une alerte pour la localiser. **Arrêter et régler** termine la simulation et ouvre les caractéristiques. Relance ensuite l’essai.

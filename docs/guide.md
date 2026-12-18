@@ -57,3 +57,13 @@ In advanced mode, double-click a device to edit its ratings. On timed contacts, 
 **Try it** — Open `examples/Avance.schema` from the installer package, start simulation and toggle SA1. Check the readings. Stop, set M1 to 230 V and repeat. M1 now shows an overvoltage alert on the 400 V supply.
 
 This teaching model applies exact voltage checks, sums current magnitudes and assigns loads to the shortest conducting path in parallel circuits. It omits startup transients, winding voltage changes during reconnection, trip curves and heating. It cannot size or validate a real installation.
+
+## Find and configure devices
+
+In either mode, open **Appareils** with **Ctrl+F** or **⌘F** on Mac. Search the current sheet by tag, device type or motor reference. Click a row to locate a device or press Enter to locate the first result.
+
+In advanced mode, stop the simulation and select **Tension manquante**. Filter by type or tag, check the list and enter a shared voltage. Only visible loads without ratings change. **Ctrl+Z** or **⌘Z** undoes the entire change.
+
+- **Motors** — Double-click a motor to set efficiency as a percentage and power factor from 0.001 to 1. Enter shaft output power to preview input power and current. **Rétablir la fiche moteur** restores the linked catalog values.
+- **Readings** — The three-phase card shows each line current. Bars scale to the configured current limit or the highest current when unlimited. Transformer readings separate active power (W) from apparent power (VA). The transformer limit applies to VA. Click a reading to locate its device.
+- **Faults** — Click an alert to locate the device. **Arrêter et régler** ends simulation and opens the device settings. Start another run to test your changes.
