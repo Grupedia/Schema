@@ -89,4 +89,18 @@ Un tiret indique une mesure indisponible, par exemple entre deux circuits isolé
 
 Pour créer ton propre montage, ouvre **Électropneumatique**. L’outil de câblage reconnaît les conduites d’air. Sur le distributeur 5/2 du modèle, 1 reçoit l’air, 4 alimente le côté fond et 2 le côté tige. Les échappements 3 et 5 sont intégrés. Donne le même repère au distributeur et à son électroaimant, par exemple **Y1**. Pour le vérin **A**, utilise **A-** en position rentrée et **A+** en position sortie sur les capteurs NO ou NF.
 
-Ce modèle pédagogique utilise une commande de 24 V CC, une pression fixe de 6 bar et une course complète de 1,2 s. Il ne calcule ni le débit, ni l’effort, ni l’effet de la charge.
+### Pression et vitesse
+
+Dans **Simulation → Cycle de deux vérins**, clique sur **Simuler**, puis fais défiler le panneau jusqu’à **Pression et débit**. P1 règle la pression de 0 à 12 bar. R1 et R2 règlent la sortie et la rentrée de A. R3 et R4 font de même pour B. Les modifications restent dans le projet. Hors simulation, double-clique sur le symbole pour saisir une valeur précise.
+
+À 6 bar, règle R1 à 50 % et R2 à 100 %. Appuie sur S1. Le vérin A sort en 2,4 s et rentre en 1,2 s. À 0 %, le passage réglé est fermé, le passage inverse reste libre. Pour régler l’échappement, relie V au vérin et D au distributeur. Le régulateur côté tige règle la sortie et celui côté fond la rentrée.
+
+La commande est en 24 V CC. Pour cet exemple, la vitesse relative est l’ouverture multipliée par la racine carrée du rapport entre la pression et 6 bar. Ce modèle pédagogique ne calcule ni les débits réels, ni les forces, ni la charge.
+
+### Essayer les distributeurs
+
+Ouvre **Distributeurs.schema** dans les exemples. Les cinq feuilles proposent un 5/2 bistable, un 5/3, un 4/2 et deux 3/2 (NF et NO) avec vérin simple effet. Dans les deux premières feuilles, S1 et S2 envoient une impulsion sur Y1 ou Y2. Le bistable conserve sa position. Le 5/3 revient au centre. Double-clique sur le 5/3 avant la simulation pour choisir le centre fermé, à l’échappement ou sous pression. Le modèle sans charge ne simule pas la dérive au centre.
+
+### Menus sur ordinateur
+
+**File** permet de créer, ouvrir et enregistrer un projet ou d’exporter une feuille en PDF. **Edit** permet de modifier, dupliquer ou supprimer une sélection et d’annuler ou rétablir une action. **View** règle le zoom, le cadrage, la grille et le panneau latéral. **Simulation** permet de lancer, arrêter ou analyser un schéma. Les commandes indisponibles dans le contexte actuel sont grisées.

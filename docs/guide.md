@@ -87,4 +87,18 @@ A dash indicates an unavailable measurement, for example across isolated circuit
 
 To draw your own circuit, open **Électropneumatique**. The wiring tool recognizes air hoses. In the example, port 1 of each 5/2 valve receives air, 4 connects to the cap end and 2 to the rod end. Exhausts 3 and 5 are built in. Give the valve and its solenoid the same tag, such as **Y1**. For cylinder **A**, use **A-** for the retracted position and **A+** for the extended position on NO or NC sensors.
 
-This educational model uses 24 V DC control, a fixed 6 bar supply and a full stroke time of 1.2 seconds. It does not calculate flow, force or load effects.
+### Pressure and speed
+
+Open **Simulation → Cycle de deux vérins**, start the simulation and scroll to **Pression et débit**. P1 sets the supply from 0 to 12 bar. R1 sets extension and R2 sets retraction for A. R3 and R4 do the same for B. The settings stay in the project. Outside simulation, double-click a symbol to enter an exact value.
+
+At 6 bar, set R1 to 50% and R2 to 100%. Press S1. A extends in 2.4 s and retracts in 1.2 s. At 0%, the metered path closes while reverse flow stays free. For exhaust control, connect V to the cylinder and D to the valve. The rod end controls extension and the cap end controls retraction.
+
+The example uses 24 V DC. Relative speed equals the opening fraction times the square root of the pressure divided by 6 bar. This educational approximation omits actual flow, force and load.
+
+### Try the valves
+
+Open **Distributeurs.schema** from the examples. Five sheets demonstrate a bistable 5/2, a 5/3, a 4/2 and NC and NO 3/2 valves with spring-return cylinders. On the first two sheets, S1 and S2 pulse Y1 and Y2. The bistable valve retains its position. The 5/3 returns to center. Double-click it outside simulation to choose closed, exhausted or pressurized center. This unloaded model does not simulate drift at center.
+
+### Desktop menus
+
+**File** creates, opens and saves projects and exports sheets as PDF. **Edit** modifies, duplicates or removes selections and supports undo and redo. **View** controls zoom, fit, grid and sidebar. **Simulation** runs, stops or analyzes a diagram. Unavailable actions are disabled.
