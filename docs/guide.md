@@ -34,3 +34,11 @@ Keep the ZIP and key private. If either is missing, contact the person who suppl
 Under **Commande**, place a **Sélecteur NO** and **Sélecteur NF**. Give both contacts the same tag, such as **SA1**, to operate them together. In simulation click either selector or **SA1 · Position 0**. Position 1 closes the normally open contact and opens the normally closed one. It stays selected until clicked again. Each simulation starts in position 0.
 
 Open `examples/Selecteur.schema` from the download to try the two-lamp example. Drawings with selectors require version 0.3.13 or later.
+
+## Simulate a 24 V control circuit
+
+Open `examples/Transformateur.schema`, click **Simuler**, then toggle **SA1**. T1 supplies 24 V to the KM1 coil. The matching KM1 contactor closes the three-phase motor circuit.
+
+Choose **Commande → Transformateur** and double-click T1 to set both voltages. The simulated supply provides 400 V between phases or 230 V between phase and neutral at P1 and P2. Use S1 and S2 as the two ends of the isolated control loop. Double-click a coil or lamp to set its rated voltage. A blank rating accepts any voltage.
+
+The simulation flags voltage mismatches and secondary shorts. It does not model currents or losses or validate real installations.

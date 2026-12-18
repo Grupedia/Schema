@@ -36,3 +36,11 @@ Garde la clé et le ZIP confidentiels. En cas de fichier manquant, contacte la p
 Dans **Commande**, place un **Sélecteur NO** et un **Sélecteur NF**. Donne-leur le même repère, par exemple **SA1**, pour les commander ensemble. Dans **Simuler**, clique sur le sélecteur ou sur **SA1 · Position 0**. En position 1, le contact NO se ferme et le NF s’ouvre. La position reste maintenue jusqu’au prochain clic. La simulation suivante démarre en position 0.
 
 Ouvre `examples/Selecteur.schema` dans le téléchargement pour essayer avec deux voyants. Les fichiers qui utilisent ces symboles nécessitent la version 0.3.13 ou une version ultérieure.
+
+## Simuler une commande en 24 V
+
+Ouvre `examples/Transformateur.schema`, clique sur **Simuler**, puis bascule **SA1**. Le secondaire de T1 alimente la bobine KM1 en 24 V. Le contacteur KM1 ferme alors le circuit triphasé du moteur.
+
+Pour créer ton schéma, sélectionne **Commande → Transformateur**. Double-clique sur T1 pour régler les tensions. Le réseau simulé fournit 400 V entre deux phases et 230 V entre phase et neutre sur P1 et P2. Utilise S1 et S2 comme les deux extrémités de la boucle de commande isolée. Double-clique sur une bobine ou un voyant pour préciser sa tension nominale. Un champ vide accepte toute tension.
+
+La simulation signale une tension incompatible ou un court-circuit au secondaire. Elle ne modélise ni les courants ni les pertes et ne valide pas une installation réelle.
