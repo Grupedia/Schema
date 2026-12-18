@@ -42,3 +42,18 @@ Open `examples/Transformateur.schema`, click **Simuler**, then toggle **SA1**. T
 Choose **Commande → Transformateur** and double-click T1 to set both voltages. The simulated supply provides 400 V between phases or 230 V between phase and neutral at P1 and P2. Use S1 and S2 as the two ends of the isolated control loop. Double-click a coil or lamp to set its rated voltage. A blank rating accepts any voltage.
 
 The simulation flags voltage mismatches and secondary shorts. It does not model currents or losses or validate real installations.
+
+## Standard and advanced modes
+
+Stop the simulation and select **Standard** or **Avancé** above the component library. The file saves this choice for each sheet. Standard retains the existing transformer checks and optional voltage ratings for coils and lamps.
+
+In advanced mode, double-click a device to edit its ratings. On timed contacts, select **Caractéristiques électriques** in the selection toolbar to edit limits separately from timing.
+
+- Three-phase sources use line-to-line voltage (400 V by default). Single phases use line-to-neutral voltage (230 V by default). Set a current limit per phase. Connected loads determine the actual demand.
+- Powered motors, coils and lamps require a voltage rating. Default powers are 750 W, 10 W and 5 W respectively. Use the line voltage for the simulated motor connection. Catalog motors use nameplate data. Changing power or voltage recalculates current using available efficiency and power factor, each defaulting to 1.
+- Empty limits are disabled. Transformer capacity is in VA. Source and contact limits use W. Open **Mesures estimées** for readings. Multi-pole devices show the highest pole current.
+- Missing ratings and undervoltage block operation. Overvoltage simulates immediate damage. Overload trips supplies and protective devices or simulates equipment failure. Click an alert to locate the device. Reset or stop the simulation to clear faults.
+
+**Try it** — Open `examples/Avance.schema` from the installer package, start simulation and toggle SA1. Check the readings. Stop, set M1 to 230 V and repeat. M1 now shows an overvoltage alert on the 400 V supply.
+
+This teaching model applies exact voltage checks, sums current magnitudes and assigns loads to the shortest conducting path in parallel circuits. It omits startup transients, winding voltage changes during reconnection, trip curves and heating. It cannot size or validate a real installation.

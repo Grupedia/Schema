@@ -44,3 +44,18 @@ Ouvre `examples/Transformateur.schema`, clique sur **Simuler**, puis bascule **S
 Pour créer ton schéma, sélectionne **Commande → Transformateur**. Double-clique sur T1 pour régler les tensions. Le réseau simulé fournit 400 V entre deux phases et 230 V entre phase et neutre sur P1 et P2. Utilise S1 et S2 comme les deux extrémités de la boucle de commande isolée. Double-clique sur une bobine ou un voyant pour préciser sa tension nominale. Un champ vide accepte toute tension.
 
 La simulation signale une tension incompatible ou un court-circuit au secondaire. Elle ne modélise ni les courants ni les pertes et ne valide pas une installation réelle.
+
+## Choisir Standard ou Avancé
+
+Arrête la simulation puis choisis le mode en haut du panneau gauche. Le fichier enregistre ce choix par feuille. **Standard** conserve le fonctionnement précédent, y compris les contrôles du transformateur et des tensions renseignées pour les bobines et les voyants.
+
+En **Avancé**, double-clique sur un appareil pour saisir ses valeurs. Pour un contact temporisé, sélectionne-le et clique sur **Caractéristiques électriques** afin de conserver l’accès au réglage de la durée.
+
+- **Sources** — Le triphasé utilise la tension entre phases (400 V par défaut) et la phase simple utilise la tension phase-neutre (230 V par défaut). La limite de courant s’applique par phase. Les charges déterminent le courant demandé.
+- **Charges** — La tension nominale est obligatoire pour les moteurs, bobines et voyants alimentés. Sans référence, les puissances proposées sont respectivement 750 W, 10 W et 5 W. Le moteur utilise la tension de ligne du couplage simulé. Une référence fournit ses valeurs de catalogue. En cas de changement de puissance ou de tension, le courant est estimé avec le rendement et le facteur de puissance disponibles. Chacun vaut 1 par défaut.
+- **Limites** — Les champs de limite vides restent sans contrôle. La puissance maximale du transformateur est en VA, celle de la source et des contacts en W. Ouvre **Mesures estimées** pour voir le courant et la puissance. Pour un appareil à plusieurs pôles, le courant affiché est celui du pôle le plus chargé.
+- **Alertes** — Une tension manquante ou insuffisante bloque la charge. Une surtension simule un dommage immédiat. Une surcharge déclenche une protection ou une source, ou simule une panne sur un autre appareil. Clique sur une alerte pour localiser l’appareil. Réinitialise ou termine la simulation pour effacer les pannes.
+
+**Essai** — Ouvre `examples/Avance.schema` dans les fichiers de l’installateur, lance la simulation et bascule SA1. Observe les mesures. Arrête la simulation, change la tension nominale de M1 à 230 V puis répète l’essai. Le modèle signale la surtension de M1 sur le réseau 400 V.
+
+Ce modèle pédagogique compare strictement les valeurs nominales. Il additionne les intensités sans déphasage et attribue la charge au chemin conducteur le plus court en cas de chemins parallèles. Il ne reproduit pas les transitoires de démarrage, les variations de couplage des enroulements, les courbes de déclenchement ou l’échauffement. Il ne permet pas de dimensionner ou de valider une installation.
