@@ -43,9 +43,9 @@ Choose **Commande → Transformateur** and double-click T1 to set both voltages.
 
 The simulation flags voltage mismatches and secondary shorts. It does not model currents or losses or validate real installations.
 
-## Standard and advanced modes
+## Simple and advanced modes
 
-Stop the simulation and select **Standard** or **Avancé** above the component library. The file saves this choice for each sheet. Standard retains the existing transformer checks and optional voltage ratings for coils and lamps.
+Stop the simulation and select **Simple** or **Avancé** above the component library. The file saves this choice for each sheet. Simple retains the existing transformer checks and optional voltage ratings for coils and lamps.
 
 In advanced mode, double-click a device to edit its ratings. On timed contacts, select **Caractéristiques électriques** in the selection toolbar to edit limits separately from timing.
 
@@ -67,3 +67,14 @@ In advanced mode, stop the simulation and select **Tension manquante**. Filter b
 - **Motors** — Double-click a motor to set efficiency as a percentage and power factor from 0.001 to 1. Enter shaft output power to preview input power and current. **Rétablir la fiche moteur** restores the linked catalog values.
 - **Readings** — The three-phase card shows each line current. Bars scale to the configured current limit or the highest current when unlimited. Transformer readings separate active power (W) from apparent power (VA). The transformer limit applies to VA. Click a reading to locate its device.
 - **Faults** — Click an alert to locate the device. **Arrêter et régler** ends simulation and opens the device settings. Start another run to test your changes.
+
+## Using the multimeter
+
+The check mark under **Mode de simulation** shows the active mode for this sheet. **Simple** uses a 400/230 V supply and the specified or default load powers. **Avancé** includes customized supplies and simulated failures. End the simulation before switching modes.
+
+1. Open `examples/Avance.schema`, click **Simuler**, then **Multimètre** at the lower left of the drawing.
+2. In **V~ Tension**, click T1 terminals S1 and S2. Probes A and B mark the two points. The display reads 24 V. You can also click wires. A third click starts a new pair.
+3. In **A~ Courant**, click the wire between SA1 and coil KM1. The selected wire turns orange. Toggle SA1 to see the current change from 0 to 0.5 A. The meter follows changes while you operate the controls.
+4. Use the double arrow to move the meter, the eraser to clear it or the cross to close it. Probing leaves the wiring unchanged.
+
+A dash indicates an unavailable measurement, for example across isolated circuits or on a parallel path with an unknown current split. Zero is displayed explicitly. Current is a steady-state estimate. The model assumes balanced windings for star and delta readings.

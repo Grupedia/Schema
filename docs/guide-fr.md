@@ -45,9 +45,9 @@ Pour créer ton schéma, sélectionne **Commande → Transformateur**. Double-cl
 
 La simulation signale une tension incompatible ou un court-circuit au secondaire. Elle ne modélise ni les courants ni les pertes et ne valide pas une installation réelle.
 
-## Choisir Standard ou Avancé
+## Choisir Simple ou Avancé
 
-Arrête la simulation puis choisis le mode en haut du panneau gauche. Le fichier enregistre ce choix par feuille. **Standard** conserve le fonctionnement précédent, y compris les contrôles du transformateur et des tensions renseignées pour les bobines et les voyants.
+Arrête la simulation puis choisis le mode en haut du panneau gauche. Le fichier enregistre ce choix par feuille. **Simple** conserve le fonctionnement précédent, y compris les contrôles du transformateur et des tensions renseignées pour les bobines et les voyants.
 
 En **Avancé**, double-clique sur un appareil pour saisir ses valeurs. Pour un contact temporisé, sélectionne-le et clique sur **Caractéristiques électriques** afin de conserver l’accès au réglage de la durée.
 
@@ -69,3 +69,14 @@ En mode **Avancé**, hors simulation, clique sur **Tension manquante**. Filtre p
 - **Moteurs** — Double-clique sur un moteur pour régler le rendement en pourcentage et le facteur de puissance de 0,001 à 1. La puissance saisie correspond à la puissance utile. La puissance absorbée et le courant estimé apparaissent dans la fenêtre. Le bouton **Rétablir la fiche moteur** reprend les données de la référence associée.
 - **Mesures** — La carte du triphasé indique le courant de chaque phase. Les barres utilisent la limite réglée par phase ou, si elle est absente, le courant le plus élevé. Les mesures du transformateur distinguent puissance active (W) et apparente (VA). La limite du transformateur porte sur les VA. Clique sur une mesure pour retrouver l’appareil.
 - **Pannes** — Clique sur une alerte pour la localiser. **Arrêter et régler** termine la simulation et ouvre les caractéristiques. Relance ensuite l’essai.
+
+## Utiliser le multimètre
+
+Le bouton coché sous **Mode de simulation** indique le mode de la feuille. **Simple** utilise le réseau 400/230 V et les puissances renseignées ou proposées par défaut. **Avancé** tient compte des réglages du réseau et des pannes. Termine la simulation avant de changer de mode.
+
+1. Ouvre `examples/Avance.schema`, clique sur **Simuler**, puis sur **Multimètre** en bas à gauche du dessin.
+2. En **V~ Tension**, clique sur les bornes S1 et S2 du transformateur T1. Les pointes A et B indiquent les deux points mesurés. L’écran affiche 24 V. Tu peux aussi cliquer sur des fils. Un troisième clic commence une nouvelle mesure.
+3. En **A~ Courant**, clique sur le fil entre SA1 et la bobine KM1. Le fil se colore en orange. Bascule SA1 pour voir le courant passer de 0 à 0,5 A. La sélection reste en place quand tu actionnes les commandes.
+4. Utilise la double flèche pour déplacer le multimètre, la gomme pour effacer la mesure et la croix pour le fermer. Les mesures ne modifient pas le câblage.
+
+Un tiret indique une mesure indisponible, par exemple entre deux circuits isolés ou sur un fil dont le courant se répartit entre plusieurs chemins idéaux. Une valeur de zéro est affichée explicitement. Le courant est une estimation du modèle de simulation sans transitoires. Le modèle suppose des enroulements équilibrés pour les mesures en étoile et en triangle.
