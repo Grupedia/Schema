@@ -80,3 +80,13 @@ Le bouton coché sous **Mode de simulation** indique le mode de la feuille. **Si
 4. Utilise la double flèche pour déplacer le multimètre, la gomme pour effacer la mesure et la croix pour le fermer. Les mesures ne modifient pas le câblage.
 
 Un tiret indique une mesure indisponible, par exemple entre deux circuits isolés ou sur un fil dont le courant se répartit entre plusieurs chemins idéaux. Une valeur de zéro est affichée explicitement. Le courant est une estimation du modèle de simulation sans transitoires. Le modèle suppose des enroulements équilibrés pour les mesures en étoile et en triangle.
+
+## Essayer le cycle électropneumatique
+
+1. À l’accueil, ouvre **Cycle de deux vérins**. Clique sur **Simuler**, puis sur **S1 · Marche**. A sort, B sort, B rentre, puis A rentre. Les capteurs de fin de course font avancer le cycle. Une fois les deux vérins rentrés, appuie de nouveau sur S1 pour recommencer.
+2. Observe les conduites bleues sous pression et la course des tiges en pourcentage. **P1** coupe l’air et suspend le mouvement. La commande électrique reste active et le mouvement peut reprendre dès que tu rétablis l’air.
+3. Essaie **S0** pendant le cycle. La commande des électroaimants se coupe, les distributeurs reviennent au repos et les vérins rentrent si l’air est disponible.
+
+Pour créer ton propre montage, ouvre **Électropneumatique**. L’outil de câblage reconnaît les conduites d’air. Sur le distributeur 5/2 du modèle, 1 reçoit l’air, 4 alimente le côté fond et 2 le côté tige. Les échappements 3 et 5 sont intégrés. Donne le même repère au distributeur et à son électroaimant, par exemple **Y1**. Pour le vérin **A**, utilise **A-** en position rentrée et **A+** en position sortie sur les capteurs NO ou NF.
+
+Ce modèle pédagogique utilise une commande de 24 V CC, une pression fixe de 6 bar et une course complète de 1,2 s. Il ne calcule ni le débit, ni l’effort, ni l’effet de la charge.

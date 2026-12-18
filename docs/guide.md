@@ -78,3 +78,13 @@ The check mark under **Mode de simulation** shows the active mode for this sheet
 4. Use the double arrow to move the meter, the eraser to clear it or the cross to close it. Probing leaves the wiring unchanged.
 
 A dash indicates an unavailable measurement, for example across isolated circuits or on a parallel path with an unknown current split. Zero is displayed explicitly. Current is a steady-state estimate. The model assumes balanced windings for star and delta readings.
+
+## Try the electro-pneumatic cycle
+
+1. On the home screen, open **Cycle de deux vérins**. Click **Simuler**, then **S1 · Marche**. A extends, B extends, B retracts, then A retracts. End sensors advance the sequence. Press S1 again once both cylinders are home to repeat the cycle.
+2. Watch the blue pressurized hoses and each rod’s travel percentage. **P1** cuts the air and pauses motion. The control circuit stays live, so motion can resume when you restore air.
+3. Press **S0** during the cycle. The solenoids drop out, the valves spring back and the cylinders retract if air is available.
+
+To draw your own circuit, open **Électropneumatique**. The wiring tool recognizes air hoses. In the example, port 1 of each 5/2 valve receives air, 4 connects to the cap end and 2 to the rod end. Exhausts 3 and 5 are built in. Give the valve and its solenoid the same tag, such as **Y1**. For cylinder **A**, use **A-** for the retracted position and **A+** for the extended position on NO or NC sensors.
+
+This educational model uses 24 V DC control, a fixed 6 bar supply and a full stroke time of 1.2 seconds. It does not calculate flow, force or load effects.
