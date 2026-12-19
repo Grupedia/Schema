@@ -21,6 +21,10 @@ The app starts in French. Click **FR** on the home screen or at the bottom right
 
 The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue**, select a compatible Grupedia motor JSON file and choose **Installer**. Try the fictional record in `examples/demo.json` included in the download. Installed catalogs stay on your device. A reference attached to a motor travels with the project.
 
+## Motor rotation
+
+During simulation, a green clockwise arrow ↻ shows forward rotation and a blue counterclockwise arrow ↺ shows reverse rotation. The simulator uses the phase sequence at U1, V1 and W1. Try **Démarrage à deux sens** with S1, then S0, then S2. The arrow disappears when the motor stops. No arrow appears if direction is unknown, including for single-phase motors.
+
 ## Upgrade to Pro
 
 Paid licenses are available for six months, one year or a lifetime. Six-month keys require 0.3.20 or later. The term starts at issue and ends at the same UTC time six calendar months later, using the last day of a shorter month when needed.

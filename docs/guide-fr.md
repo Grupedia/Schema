@@ -23,6 +23,10 @@ Le catalogue est vide au départ. Dans **Catalogue moteurs**, choisis **Importer
 
 La simulation est pédagogique. Elle ne valide pas la sécurité d’une installation réelle.
 
+## Sens de rotation du moteur
+
+En simulation, une flèche verte ↻ indique la marche avant et une flèche bleue ↺ la marche arrière. Le sens dépend de l’ordre des phases sur U1, V1 et W1. Pour le vérifier, ouvre **Démarrage à deux sens** et actionne S1, puis S0, puis S2. La flèche disparaît à l’arrêt. Elle reste absente si le sens est indéterminé, notamment en monophasé.
+
 ## Passer à Pro
 
 Les licences payantes sont disponibles pour six mois, un an ou à vie. Les clés de six mois nécessitent la version 0.3.20 ou ultérieure. La durée commence à l’émission, à la même heure UTC six mois calendaires avant l’échéance. Si le jour n’existe pas dans le mois d’arrivée, l’échéance tombe le dernier jour du mois.
