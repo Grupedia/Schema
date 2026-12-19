@@ -27,9 +27,9 @@ During simulation, a green clockwise arrow ↻ shows forward rotation and a blue
 
 ## Upgrade to Pro
 
-Paid licenses are available for six months, one year or a lifetime. Cloud-issued keys require version 0.3.23 or later. Previously issued keys remain valid. The term starts at issue and ends at the same UTC time six calendar months later, using the last day of a shorter month when needed.
+Trials last the specified number of days. Other licenses can cover a number of months or years, or last a lifetime. The term starts at issue. Calendar terms use UTC and end on the last day of a shorter month if needed. Activate only your individual key from a company or university batch. Existing licenses remain valid.
 
-1. Save your work and update Community to 0.3.23 or later. Close any running Pro instance.
+1. Save your work and update Community to 0.3.24 or later. Close any running Pro instance.
 2. Choose **Upgrade to Pro → I already have a key**, paste your key and activate online. If already activated, choose **Manage license → Install and open Pro**.
 3. Community downloads the private package, verifies its signature and starts installation. On Apple Silicon, Pro installs in your personal Applications folder (`~/Applications`). On Windows x64, the installer runs for your user account. Follow any system prompts.
 4. Pro opens and Community closes. Both apps remain installed. Launch **Grupedia Schema Pro** for future work. Use the same system account and allow keychain access if prompted. If necessary, enter the same key in Pro. Reconnect at least every 30 days.
