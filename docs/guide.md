@@ -2,6 +2,8 @@
 
 [Downloads](../README.md) · [Français](guide-fr.md)
 
+The app starts in French. Click **FR** on the home screen or at the bottom right of the editor to switch to English. Click **EN** to switch back. The moon and sun buttons change the theme. Both preferences stay on this device. Switching preserves unsaved work. This guide uses the French labels shown by default.
+
 1. On the home screen, open **Démarrage étoile-triangle**. This example starts a motor in star, then switches to delta.
 2. Click **Simuler**, then **S1 · Marche**. Watch the status change from **Étoile** to **Triangle** after three seconds.
 3. Click **S0 · Arrêt**. Start again and click **F1 · Déclencher** to simulate an overload trip. **F1 · Réarmer** clears the trip. Press **S1** again to restart.
@@ -21,7 +23,9 @@ The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue
 
 ## Upgrade to Pro
 
-1. Save your projects. If you have Community 0.3.9, install Community 0.3.11 to see **Passer à Pro**. Choose **Voir les offres** to compare plans. Online checkout is not available yet.
+Paid licenses are available for six months, one year or a lifetime. Six-month keys require 0.3.20 or later. The term starts at issue and ends at the same UTC time six calendar months later, using the last day of a shorter month when needed. After activation, the window title shows **Grupedia Schema Pro**. Install the private Pro package for paid tools. Activation leaves your installed application filename unchanged.
+
+1. Save your projects. Install the latest Community version to see **Passer à Pro**. Choose **Voir les offres** to compare plans. Online checkout is not available yet.
 2. Extract your private delivery ZIP. Open **Passer à Pro → J’ai déjà une clé** and paste the complete key from **License.txt**. Activation requires internet. Reconnect every 30 days.
 3. On Apple Silicon, open the included DMG and drag Pro to Applications. On Windows x64, extract the inner ZIP fully, then launch the EXE. Run Setup.exe.
 4. Open Pro under the same system account. If the system credential is unavailable, use **Gérer la licence** in Pro and enter the same key. You can also activate directly in Pro without installing Community.

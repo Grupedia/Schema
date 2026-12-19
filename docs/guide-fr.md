@@ -2,6 +2,8 @@
 
 [Téléchargements](../README.md) · [English](guide.md)
 
+Sur l’accueil ou en bas à droite de l’éditeur, clique sur **FR** pour passer en anglais et sur **EN** pour revenir au français. La lune et le soleil changent le thème. Ces préférences restent sur cet appareil et ne modifient pas le projet ouvert.
+
 1. Depuis l’accueil, ouvre **Démarrage étoile-triangle**.
 2. Clique sur **Simuler**, puis sur **S1 · Marche**. Après trois secondes, le moteur passe de **Étoile** à **Triangle**.
 3. Clique sur **S0 · Arrêt**. Redémarre, puis clique sur **F1 · Déclencher** pour simuler un défaut thermique. Après **F1 · Réarmer**, appuie de nouveau sur **S1**.
@@ -23,7 +25,9 @@ La simulation est pédagogique. Elle ne valide pas la sécurité d’une install
 
 ## Passer à Pro
 
-1. Enregistre tes projets. Si tu utilises Community 0.3.9, installe Community 0.3.11 pour accéder au bouton **Passer à Pro**. Choisis **Voir les offres** pour comparer les éditions. La boutique en ligne est en préparation.
+Les licences payantes sont disponibles pour six mois, un an ou à vie. Les clés de six mois nécessitent la version 0.3.20 ou ultérieure. La durée commence à l’émission, à la même heure UTC six mois calendaires avant l’échéance. Si le jour n’existe pas dans le mois d’arrivée, l’échéance tombe le dernier jour du mois. Après activation, le titre de la fenêtre devient **Grupedia Schema Pro**. Installe le paquet Pro privé pour utiliser les outils payants. Le nom du fichier installé reste inchangé.
+
+1. Enregistre tes projets. Installe la dernière version de Community pour accéder au bouton **Passer à Pro**. Choisis **Voir les offres** pour comparer les éditions. La boutique en ligne est en préparation.
 2. Décompresse le ZIP privé reçu avec la licence. Clique sur **Passer à Pro → J’ai déjà une clé**, puis colle toute la clé du fichier **License.txt**. Active ta licence en ligne et reconnecte-toi tous les 30 jours.
 3. Sur Mac Apple Silicon, ouvre le DMG et glisse Pro dans Applications. Sur Windows x64, décompresse aussi le ZIP interne avant de lancer le fichier EXE. Lance Setup.exe.
 4. Lance Pro avec le même compte système. Si nécessaire, saisis la même clé dans **Gérer la licence**. Tu peux aussi activer Pro directement sans installer Community.
