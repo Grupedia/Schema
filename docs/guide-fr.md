@@ -25,15 +25,15 @@ La simulation est pédagogique. Elle ne valide pas la sécurité d’une install
 
 ## Passer à Pro
 
-Les licences payantes sont disponibles pour six mois, un an ou à vie. Les clés de six mois nécessitent la version 0.3.20 ou ultérieure. La durée commence à l’émission, à la même heure UTC six mois calendaires avant l’échéance. Si le jour n’existe pas dans le mois d’arrivée, l’échéance tombe le dernier jour du mois. Après activation, le titre de la fenêtre devient **Grupedia Schema Pro**. Installe le paquet Pro privé pour utiliser les outils payants. Le nom du fichier installé reste inchangé.
+Les licences payantes sont disponibles pour six mois, un an ou à vie. Les clés de six mois nécessitent la version 0.3.20 ou ultérieure. La durée commence à l’émission, à la même heure UTC six mois calendaires avant l’échéance. Si le jour n’existe pas dans le mois d’arrivée, l’échéance tombe le dernier jour du mois.
 
-1. Enregistre tes projets. Installe la dernière version de Community pour accéder au bouton **Passer à Pro**. Choisis **Voir les offres** pour comparer les éditions. La boutique en ligne est en préparation.
-2. Décompresse le ZIP privé reçu avec la licence. Clique sur **Passer à Pro → J’ai déjà une clé**, puis colle toute la clé du fichier **License.txt**. Active ta licence en ligne et reconnecte-toi tous les 30 jours.
-3. Sur Mac Apple Silicon, ouvre le DMG et glisse Pro dans Applications. Sur Windows x64, décompresse aussi le ZIP interne avant de lancer le fichier EXE. Lance Setup.exe.
-4. Lance Pro avec le même compte système. Si nécessaire, saisis la même clé dans **Gérer la licence**. Tu peux aussi activer Pro directement sans installer Community.
-5. Rouvre tes projets. Lors du premier accès au catalogue, Pro copie la bibliothèque Community si celle de Pro n’existe pas encore. Les deux bibliothèques évoluent ensuite séparément.
+1. Enregistre tes projets, mets Community à jour vers la version 0.3.21 ou ultérieure et ferme Pro s’il est ouvert.
+2. Choisis **Passer à Pro → J’ai déjà une clé**, colle la clé et active-la en ligne. Si la licence est déjà active, choisis **Gérer la licence → Installer et ouvrir Pro**.
+3. Community télécharge le paquet privé, vérifie sa signature et lance l’installation. Sur Mac Apple Silicon, Pro se place dans ton dossier Applications personnel (`~/Applications`). Sous Windows x64, l’installation concerne ton compte utilisateur. Suis les indications du système.
+4. Pro s’ouvre et Community se ferme. Les deux applications restent installées. Pour la suite, lance **Grupedia Schema Pro** avec le même compte système. Autorise l’accès au trousseau si nécessaire. Si Pro le demande, saisis la même clé. Reconnecte-toi au moins tous les 30 jours.
+5. Rouvre tes projets. Au premier accès au catalogue, Pro copie ta bibliothèque Community si celle de Pro n’existe pas encore. Les bibliothèques évoluent ensuite séparément.
 
-Garde la clé et le ZIP confidentiels. En cas de fichier manquant, contacte la personne qui a fourni la licence.
+Si l’installation échoue, réessaie dans **Gérer la licence**. L’activation reste sur ton appareil. L’installateur seul ne permet pas d’activer un autre ordinateur. Garde la clé et les anciens ZIP de livraison confidentiels.
 
 ## Sélecteur à deux positions
 

@@ -23,15 +23,15 @@ The catalog starts empty. Open **Catalogue moteurs** → **Importer un catalogue
 
 ## Upgrade to Pro
 
-Paid licenses are available for six months, one year or a lifetime. Six-month keys require 0.3.20 or later. The term starts at issue and ends at the same UTC time six calendar months later, using the last day of a shorter month when needed. After activation, the window title shows **Grupedia Schema Pro**. Install the private Pro package for paid tools. Activation leaves your installed application filename unchanged.
+Paid licenses are available for six months, one year or a lifetime. Six-month keys require 0.3.20 or later. The term starts at issue and ends at the same UTC time six calendar months later, using the last day of a shorter month when needed.
 
-1. Save your projects. Install the latest Community version to see **Passer à Pro**. Choose **Voir les offres** to compare plans. Online checkout is not available yet.
-2. Extract your private delivery ZIP. Open **Passer à Pro → J’ai déjà une clé** and paste the complete key from **License.txt**. Activation requires internet. Reconnect every 30 days.
-3. On Apple Silicon, open the included DMG and drag Pro to Applications. On Windows x64, extract the inner ZIP fully, then launch the EXE. Run Setup.exe.
-4. Open Pro under the same system account. If the system credential is unavailable, use **Gérer la licence** in Pro and enter the same key. You can also activate directly in Pro without installing Community.
-5. Open your saved projects. When you first open the motor catalog, Pro copies the Community library if no Pro library exists. Later changes stay separate.
+1. Save your work and update Community to 0.3.21 or later. Close any running Pro instance.
+2. Choose **Upgrade to Pro → I already have a key**, paste your key and activate online. If already activated, choose **Manage license → Install and open Pro**.
+3. Community downloads the private package, verifies its signature and starts installation. On Apple Silicon, Pro installs in your personal Applications folder (`~/Applications`). On Windows x64, the installer runs for your user account. Follow any system prompts.
+4. Pro opens and Community closes. Both apps remain installed. Launch **Grupedia Schema Pro** for future work. Use the same system account and allow keychain access if prompted. If necessary, enter the same key in Pro. Reconnect at least every 30 days.
+5. Reopen your saved projects. The first time you open the catalog, Pro copies your Community library if no Pro library exists. Later changes stay separate.
 
-Keep the ZIP and key private. If either is missing, contact the person who supplied your license.
+If installation fails, retry in **Manage license**. Your activation stays on the device. A copied installer alone cannot activate another computer. Keep your key and any earlier delivery ZIP private.
 
 ## Two-position selector
 
