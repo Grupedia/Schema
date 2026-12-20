@@ -66,6 +66,15 @@ In advanced mode, double-click a device to edit its ratings. On timed contacts, 
 
 This teaching model applies exact voltage checks, sums current magnitudes and assigns loads to the shortest conducting path in parallel circuits. It omits startup transients, winding voltage changes during reconnection, trip curves and heating. It cannot size or validate a real installation.
 
+## Test circuit breakers and control isolation
+
+1. Open `examples/Protection.schema` in version 0.3.27 or later. Start the simulation and switch SA1 to position 1. Q1 protects the motor circuit and its auxiliary contact shares its tag. Q2 independently controls the 24 V circuit. Open Q2 to see KM1 drop out. Return SA1 to 0 before closing Q2.
+2. In **Control**, the 1P disconnector opens one conductor and the 2P version opens both conductors together. Give independent devices distinct tags. A Q auxiliary contact follows the switch or breaker with the same tag.
+3. In **Protection**, choose a simple or thermal-magnetic breaker with one or three poles. Both types operate manually in simple mode. In advanced mode the simple version trips immediately when its configured limit is exceeded.
+4. To simulate overload in this example, stop the simulation, double-click Q1 and set Ir to 2 A. Start again and switch SA1 on. After two seconds of sustained overload Q1 trips. The magnetic threshold Im equals Ir times the selected multiplier. Current at or above Im or a direct short through the device trips it immediately. **Reset** leaves the breaker open. **Close** reconnects it.
+
+This teaching model uses a fixed delay and ideal conductors. It does not calculate manufacturer trip curves, actual short-circuit currents or protection selectivity. The settings are for this exercise only.
+
 ## Find and configure devices
 
 In either mode, open **Appareils** with **Ctrl+F** or **⌘F** on Mac. Search the current sheet by tag, device type or motor reference. Click a row to locate a device or press Enter to locate the first result.

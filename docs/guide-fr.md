@@ -68,6 +68,15 @@ En **Avancé**, double-clique sur un appareil pour saisir ses valeurs. Pour un c
 
 Ce modèle pédagogique compare strictement les valeurs nominales. Il additionne les intensités sans déphasage et attribue la charge au chemin conducteur le plus court en cas de chemins parallèles. Il ne reproduit pas les transitoires de démarrage, les variations de couplage des enroulements, les courbes de déclenchement ou l’échauffement. Il ne permet pas de dimensionner ou de valider une installation.
 
+## Tester les protections et le sectionneur de commande
+
+1. Ouvre `examples/Protection.schema` dans la version 0.3.27 ou ultérieure. Lance la simulation et passe SA1 en position 1. Q1 protège le circuit du moteur et son contact auxiliaire porte le même repère. Q2 commande séparément le circuit 24 V. Ouvre Q2 pour observer la chute de KM1. Remets SA1 sur 0 avant de refermer Q2.
+2. Dans **Commande**, le sectionneur 1P ouvre un conducteur et le 2P ouvre deux conducteurs ensemble. Donne un repère distinct à chaque appareil indépendant. Un **Contact Q** suit le sectionneur ou le disjoncteur de même repère.
+3. Dans **Protection**, choisis le disjoncteur simple ou magnétothermique, en 1P ou 3P. En mode simple, les deux types s’ouvrent et se ferment manuellement. En mode avancé, le simple déclenche immédiatement si sa limite configurée est dépassée.
+4. Pour tester la surcharge dans cet exemple, termine la simulation, double-clique sur Q1 et règle Ir à 2 A. Redémarre et actionne SA1. Après deux secondes de surcharge continue, Q1 déclenche. Le seuil magnétique Im vaut Ir multiplié par le coefficient choisi. À partir de Im ou sur un court-circuit direct traversant l’appareil, le déclenchement est immédiat. **Réarmer** laisse le circuit ouvert. **Fermer** le reconnecte.
+
+La simulation utilise un délai fixe et des conducteurs idéaux. Elle ne calcule ni la courbe constructeur, ni le courant de court-circuit réel, ni la sélectivité des protections. Ces réglages servent uniquement à l’exercice.
+
 ## Retrouver et régler les appareils
 
 Dans les deux modes, ouvre **Appareils** avec **Ctrl+F** ou **⌘F** sur Mac. Cherche un repère, un type d’appareil ou une référence moteur sur la feuille active. Clique sur un résultat pour le localiser. La touche Entrée affiche le premier résultat.
