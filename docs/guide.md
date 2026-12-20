@@ -2,7 +2,11 @@
 
 [Downloads](../README.md) · [Français](guide-fr.md)
 
-The app starts in French. Click **FR** on the home screen or at the bottom right of the editor to switch to English. Click **EN** to switch back. The moon and sun buttons change the theme. Both preferences stay on this device. Switching preserves unsaved work. This guide uses the French labels shown by default.
+The app starts in French. Click **FR** in the top bar to switch to English. Click **EN** to switch back. The moon and sun buttons change the theme. Both preferences stay on this device. Switching preserves unsaved work. This guide uses the French labels shown by default.
+
+In version 0.3.28, click **Accueil** to return home and **Reprendre** to continue editing. Save your work before closing the app. Filter the component library with **Toutes les catégories**. Select a component or wire to see its controls on the right, or in a floating toolbar on smaller screens. Undo and redo are above the drawing.
+
+The gear opens **Paramètres** for language, theme, licensing, help and updates. The **PRO** badge beside the app name indicates an active license.
 
 1. On the home screen, open **Démarrage étoile-triangle**. This example starts a motor in star, then switches to delta.
 2. Click **Simuler**, then **S1 · Marche**. Watch the status change from **Étoile** to **Triangle** after three seconds.
@@ -53,9 +57,9 @@ The simulation flags voltage mismatches and secondary shorts. It does not model 
 
 ## Simple and advanced modes
 
-Stop the simulation and select **Simple** or **Avancé** above the component library. The file saves this choice for each sheet. Simple retains the existing transformer checks and optional voltage ratings for coils and lamps.
+Stop the simulation and select **Simple** or **Avancé** in the **Inspecteur** panel on the right, or above the component library in a narrow window. The file saves this choice for each sheet. Simple retains the existing transformer checks and optional voltage ratings for coils and lamps.
 
-In advanced mode, double-click a device to edit its ratings. On timed contacts, select **Caractéristiques électriques** in the selection toolbar to edit limits separately from timing.
+In advanced mode, double-click a device to edit its ratings. On timed contacts, select **Caractéristiques électriques** in the inspector or the floating selection toolbar to edit limits separately from timing.
 
 - Three-phase sources use line-to-line voltage (400 V by default). Single phases use line-to-neutral voltage (230 V by default). Set a current limit per phase. Connected loads determine the actual demand.
 - Powered motors, coils and lamps require a voltage rating. Default powers are 750 W, 10 W and 5 W respectively. Use the line voltage for the simulated motor connection. Catalog motors use nameplate data. Changing power or voltage recalculates current using available efficiency and power factor, each defaulting to 1.

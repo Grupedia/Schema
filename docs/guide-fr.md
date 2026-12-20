@@ -2,7 +2,11 @@
 
 [Téléchargements](../README.md) · [English](guide.md)
 
-Sur l’accueil ou en bas à droite de l’éditeur, clique sur **FR** pour passer en anglais et sur **EN** pour revenir au français. La lune et le soleil changent le thème. Ces préférences restent sur cet appareil et ne modifient pas le projet ouvert.
+Dans la barre du haut, clique sur **FR** pour passer en anglais et sur **EN** pour revenir au français. La lune et le soleil changent le thème. Ces préférences restent sur cet appareil et ne modifient pas le projet ouvert.
+
+Dans la version 0.3.28, clique sur **Accueil** pour quitter l’éditeur puis sur **Reprendre** pour retrouver ton projet. Enregistre tes modifications avant de fermer l’application. Filtre la bibliothèque avec **Toutes les catégories**. Sélectionne un composant ou un fil pour afficher ses commandes à droite ou, sur petit écran, dans une barre flottante. Les boutons **Annuler** et **Rétablir** se trouvent au-dessus du dessin.
+
+La roue dentée ouvre les **Paramètres** pour choisir la langue et le thème, gérer la licence, consulter l’aide et rechercher des mises à jour. Le badge **PRO** à côté du nom de l’application indique que la licence est active.
 
 1. Depuis l’accueil, ouvre **Démarrage étoile-triangle**.
 2. Clique sur **Simuler**, puis sur **S1 · Marche**. Après trois secondes, le moteur passe de **Étoile** à **Triangle**.
@@ -55,7 +59,7 @@ La simulation signale une tension incompatible ou un court-circuit au secondaire
 
 ## Choisir Simple ou Avancé
 
-Arrête la simulation puis choisis le mode en haut du panneau gauche. Le fichier enregistre ce choix par feuille. **Simple** conserve le fonctionnement précédent, y compris les contrôles du transformateur et des tensions renseignées pour les bobines et les voyants.
+Arrête la simulation puis choisis le mode dans l’**Inspecteur** à droite ou, si la fenêtre est étroite, au-dessus de la bibliothèque de composants. Le fichier enregistre ce choix par feuille. **Simple** conserve le fonctionnement précédent, y compris les contrôles du transformateur et des tensions renseignées pour les bobines et les voyants.
 
 En **Avancé**, double-clique sur un appareil pour saisir ses valeurs. Pour un contact temporisé, sélectionne-le et clique sur **Caractéristiques électriques** afin de conserver l’accès au réglage de la durée.
 
