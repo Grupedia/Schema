@@ -4,26 +4,30 @@ Draw and simulate motor power and control circuits on your desktop. Switch betwe
 
 [Quick start](docs/guide.md) · [Guide en français](docs/guide-fr.md) · [Report a bug](https://github.com/Grupedia/Schema/issues/new/choose)
 
-## Download Community 0.3.28
+## Download Community
 
-Use **Home** to leave the editor and resume an open project. Filter components by category and select a symbol to see its controls in the **Inspector**. The gear opens settings for language, appearance, licensing and updates.
+Choose your computer below. These links always download the [latest stable Community release](https://github.com/Grupedia/Schema/releases/latest).
 
 | Platform | Download | Installation |
 | --- | --- | --- |
-| macOS · Apple Silicon | [Disk image](https://github.com/Grupedia/Schema/releases/download/v0.3.28/Grupedia-Schema-Community-0.3.28-macOS-arm64.dmg) | Open the DMG and drag the app to Applications. |
-| Windows · x64 | [Installer ZIP](https://github.com/Grupedia/Schema/releases/download/v0.3.28/Grupedia-Schema-Community-0.3.28-Windows-x64.zip) | Extract the ZIP and run Setup.exe. Requires [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
+| macOS · Apple Silicon | [Disk image](https://github.com/Grupedia/Schema/releases/latest/download/Grupedia-Schema-Community-macOS-arm64.dmg) | Open the DMG and drag the app to Applications. |
+| Windows · x64 | [Installer ZIP](https://github.com/Grupedia/Schema/releases/latest/download/Grupedia-Schema-Community-Windows-x64.zip) | Extract the ZIP and run Setup.exe. Requires [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). |
 
 These preview builds lack verified publisher signatures. macOS may block the app because it is ad hoc signed and has no Apple notarization. The Windows executable is unsigned. Follow your device’s security policy.
 
-[SHA-256 checksums](https://github.com/Grupedia/Schema/releases/download/v0.3.28/SHA256SUMS.txt) · [All releases](https://github.com/Grupedia/Schema/releases)
+[SHA-256 checksums](https://github.com/Grupedia/Schema/releases/latest/download/SHA256SUMS-latest.txt) · [All releases](https://github.com/Grupedia/Schema/releases)
 
 GitHub’s automatic source archives contain the public guides and issue forms only. For the app, choose the DMG or ZIP above.
+
+## Workspace
+
+Use **Home** to leave the editor and resume an open project. Filter components by category and select a symbol to see its controls in the **Inspector**. The gear opens settings for language, appearance, licensing and updates.
 
 ![Star-delta motor starter in the French simulation view](docs/star-delta.png)
 
 ## Automatic updates
 
-If you have 0.3.11, open **Aide** to update. Older versions require a manual installation. In 0.3.28, the gear opens **Settings** and shows the installed version. The app checks at startup and every 12 hours. Choose **Mettre à jour** to install a signed update or **Plus tard** to defer. Save any changes first. For a manual check, open the gear and choose **Rechercher des mises à jour**. In earlier versions, use **Aide**.
+If you have 0.3.11, open **Aide** to update. Older versions require a manual installation. In the current release, the gear opens **Settings** and shows the installed version. The app checks at startup and every 12 hours. Choose **Mettre à jour** to install a signed update or **Plus tard** to defer. Save any changes first. For a manual check, open the gear and choose **Rechercher des mises à jour**. In earlier versions, use **Aide**.
 
 Paste the key from your Gumroad receipt or your existing Schema key. Grupedia checks Gumroad keys with Gumroad and returns the corresponding signed license. Pro activation sends a signed license and a random device identifier to Grupedia’s Supabase service. The server records the license ID, edition, expiry, seat limit, hashed device ID and activation timestamps. Project files stay on your computer. Reconnect at least every 30 days. Use **Désactiver sur cet appareil** online to release a seat.
 

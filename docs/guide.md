@@ -1,6 +1,6 @@
 # Your first simulation
 
-[Downloads](../README.md) · [Français](guide-fr.md)
+[Downloads](../README.md#download-community) · [Français](guide-fr.md)
 
 The app starts in French. Click **FR** in the top bar to switch to English. Click **EN** to switch back. The moon and sun buttons change the theme. Both preferences stay on this device. Switching preserves unsaved work. This guide uses the French labels shown by default.
 

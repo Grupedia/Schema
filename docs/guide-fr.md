@@ -1,6 +1,6 @@
 # Première simulation
 
-[Téléchargements](../README.md) · [English](guide.md)
+[Téléchargements](../README.md#download-community) · [English](guide.md)
 
 Dans la barre du haut, clique sur **FR** pour passer en anglais et sur **EN** pour revenir au français. La lune et le soleil changent le thème. Ces préférences restent sur cet appareil et ne modifient pas le projet ouvert.
 
