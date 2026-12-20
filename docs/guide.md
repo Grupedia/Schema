@@ -29,8 +29,8 @@ During simulation, a green clockwise arrow ↻ shows forward rotation and a blue
 
 Trials last the specified number of days. Other licenses can cover a number of months or years, or last a lifetime. Each new term starts at the first successful online activation of that key, including trials and individual keys in a batch. All devices using that key share one expiry. Changing devices does not reset the start date. Previously issued keys keep their original terms. Calendar terms use UTC and end on the last day of a shorter month if needed. Activate only your individual key from a company or university batch. Existing licenses remain valid.
 
-1. Save your work and update Community to 0.3.25 or later. Close any running Pro instance.
-2. Choose **Upgrade to Pro → I already have a key**, paste your key and activate online. If already activated, choose **Manage license → Install and open Pro**.
+1. Save your work and update Community to 0.3.26 or later. Close any running Pro instance.
+2. Choose **Upgrade to Pro → I already have a key**, paste the key from your Gumroad receipt or your Schema key and activate online. If the order is pending, wait a minute and retry with the same key. If already activated, choose **Manage license → Install and open Pro**.
 3. Community downloads the private package, verifies its signature and starts installation. On Apple Silicon, Pro installs in your personal Applications folder (`~/Applications`). On Windows x64, the installer runs for your user account. Follow any system prompts.
 4. Pro opens and Community closes. Both apps remain installed. Launch **Grupedia Schema Pro** for future work. Use the same system account and allow keychain access if prompted. If necessary, enter the same key in Pro. Reconnect at least every 30 days.
 5. Reopen your saved projects. The first time you open the catalog, Pro copies your Community library if no Pro library exists. Later changes stay separate.

@@ -31,8 +31,8 @@ En simulation, une flèche verte ↻ indique la marche avant et une flèche bleu
 
 Les essais sont valables pour le nombre de jours indiqué. Les licences peuvent durer plusieurs mois, plusieurs années ou être valables à vie. Chaque nouvelle clé, y compris une clé d’essai ou de lot, commence à sa première activation en ligne réussie. Les autres appareils partagent la même échéance. Retirer un appareil ne remet pas le compteur à zéro. Les clés déjà émises gardent leurs conditions. Les mois et années se calculent en UTC, au dernier jour du mois si nécessaire. Chaque clé d’un lot Entreprise ou Université s’active individuellement. Garde uniquement la clé qui t’est attribuée. Les anciennes licences restent valides.
 
-1. Enregistre tes projets, mets Community à jour vers la version 0.3.25 ou ultérieure et ferme Pro s’il est ouvert.
-2. Choisis **Passer à Pro → J’ai déjà une clé**, colle la clé et active-la en ligne. Si la licence est déjà active, choisis **Gérer la licence → Installer et ouvrir Pro**.
+1. Enregistre tes projets, mets Community à jour vers la version 0.3.26 ou ultérieure et ferme Pro s’il est ouvert.
+2. Choisis **Passer à Pro → J’ai déjà une clé**, colle la clé de ton reçu Gumroad ou ta clé Schema et active-la en ligne. Si la commande est en attente, attends une minute et réessaie avec la même clé. Si la licence est déjà active, choisis **Gérer la licence → Installer et ouvrir Pro**.
 3. Community télécharge le paquet privé, vérifie sa signature et lance l’installation. Sur Mac Apple Silicon, Pro se place dans ton dossier Applications personnel (`~/Applications`). Sous Windows x64, l’installation concerne ton compte utilisateur. Suis les indications du système.
 4. Pro s’ouvre et Community se ferme. Les deux applications restent installées. Pour la suite, lance **Grupedia Schema Pro** avec le même compte système. Autorise l’accès au trousseau si nécessaire. Si Pro le demande, saisis la même clé. Reconnecte-toi au moins tous les 30 jours.
 5. Rouvre tes projets. Au premier accès au catalogue, Pro copie ta bibliothèque Community si celle de Pro n’existe pas encore. Les bibliothèques évoluent ensuite séparément.
